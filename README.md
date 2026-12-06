@@ -6,7 +6,7 @@
 
 **Tu propio hosting de Minecraft gratis: en tu PC o en tu VPS, con un panel moderno tipo Pterodactyl, CLI completo y túnel que oculta tu IP.**
 
-[![CI](https://img.shields.io/github/actions/workflow/status/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/ci.yml?branch=main&label=tests&logo=github&style=flat-square)](https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/actions)
+[![CI](https://img.shields.io/github/actions/workflow/status/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/ci.yml?label=tests&logo=github&style=flat-square)](https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/actions)
 [![License: MIT](https://img.shields.io/badge/licencia-MIT-8b5cf6?style=flat-square)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%E2%89%A518-3fb950?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.8%20→%201.21+-62b47a?style=flat-square)](#-software-soportado)
