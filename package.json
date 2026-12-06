@@ -1,0 +1,47 @@
+{
+  "name": "astro-hosting",
+  "version": "1.0.0",
+  "description": "Free, self-hosted Minecraft server hosting with a beautiful web panel, a full CLI, IP-hiding tunnels and automatic custom domains. Run it on your VPS or your own PC.",
+  "type": "module",
+  "bin": {
+    "astro": "bin/astro.js"
+  },
+  "main": "src/daemon.js",
+  "scripts": {
+    "start": "node bin/astro.js start",
+    "dev": "ASTRO_HOME=./.astro-dev node bin/astro.js start",
+    "test": "node --test test/*.test.js",
+    "lint": "node --check bin/astro.js && node scripts/check-syntax.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "minecraft",
+    "minecraft-server",
+    "minecraft-hosting",
+    "free-hosting",
+    "game-server-panel",
+    "pterodactyl-alternative",
+    "self-hosted",
+    "paper",
+    "purpur",
+    "fabric",
+    "velocity",
+    "tunnel",
+    "ddos-protection",
+    "cli",
+    "docker"
+  ],
+  "author": "AstroSoftwareMoon",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting.git"
+  },
+  "homepage": "https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting#readme",
+  "bugs": "https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/issues",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

@@ -1,0 +1,33 @@
+# docker compose up -d   →  panel en http://localhost:8080
+# El código de configuración inicial aparece en: docker compose logs astro
+services:
+  astro:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    image: astro-hosting:latest
+    container_name: astro
+    restart: unless-stopped
+    stop_grace_period: 2m          # deja que los mundos se guarden al parar
+    ports:
+      - "8080:8080"                # panel (ponle HTTPS con el servicio caddy de abajo)
+      - "25565-25575:25565-25575"  # servidores de Minecraft
+      # - "7000:7000"              # relay integrado (si usas este equipo como relay)
+    volumes:
+      - astro-data:/data
+    environment:
+      ASTRO_HOME: /data
+
+  # HTTPS automático para el panel: descomenta, cambia el dominio en docker/Caddyfile
+  # y quita el puerto 8080 de arriba.
+  # caddy:
+  #   image: caddy:2
+  #   restart: unless-stopped
+  #   ports: ["80:80", "443:443"]
+  #   volumes:
+  #     - ./docker/Caddyfile:/etc/caddy/Caddyfile:ro
+  #     - caddy-data:/data
+
+volumes:
+  astro-data:
+  # caddy-data:

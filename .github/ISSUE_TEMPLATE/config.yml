@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Preguntas y ayuda
+    url: https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/discussions
+    about: Dudas de instalación o configuración
+  - name: 🔒 Vulnerabilidad de seguridad
+    url: https://github.com/AstroSoftwareMoon/Astro-Minecraft-Free-Hosting/security/advisories/new
+    about: Repórtala en privado, nunca en un issue público

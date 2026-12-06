@@ -1,0 +1,5 @@
+# Cambia panel.example.com por tu dominio (registro A apuntando a este servidor).
+panel.example.com {
+	encode zstd gzip
+	reverse_proxy astro:8080
+}
